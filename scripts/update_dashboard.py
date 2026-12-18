@@ -37,7 +37,13 @@ THUMBS_DIR = ROOT / "thumbs"
 STATE_PATH = ROOT / "automation-state.json"
 SCAN_CACHE_DIR = ROOT / ".scan-cache"
 
-API_BASE = "https://tgrcode.com/mm2"
+API_BASE = os.environ.get("SMM2_API_BASE", "https://mm2.1337.party/mm2").rstrip("/")
+# This provider serves level metadata, but its thumbnail route returns an API index.
+# An explicit thumbnail backend can be configured when one is available.
+THUMBNAIL_API_BASE = os.environ.get(
+    "SMM2_THUMBNAIL_API_BASE",
+    "" if API_BASE == "https://mm2.1337.party/mm2" else API_BASE,
+).rstrip("/")
 # Owner-approved exceptions for courses that crash both TGRCode lookups.
 EXCLUDED_COURSES = {
     60971671: {"courseId": "X5L77P9VG", "date": "2026-11-06",
@@ -919,12 +925,17 @@ def localize_thumbnails(
         else:
             missing.append(course_id)
 
+    if missing and not THUMBNAIL_API_BASE:
+        unavailable = len(missing)
+        print(f"Thumbnail backend unavailable; using placeholders for {unavailable} courses", flush=True)
+        missing = []
+
     def fetch_thumbnail(course_id: str) -> tuple[str, bool, str]:
         if delay:
             time.sleep(delay)
         output = THUMBS_DIR / f"{course_id}.jpg"
         try:
-            download_binary(f"{API_BASE}/level_thumbnail/{course_id}", output, timeout, retries)
+            download_binary(f"{THUMBNAIL_API_BASE}/level_thumbnail/{course_id}", output, timeout, retries)
         except RuntimeError as error:
             return course_id, False, str(error)
         return course_id, output.exists() and output.stat().st_size > 0, ""
@@ -951,7 +962,7 @@ def localize_thumbnails(
                 output = THUMBS_DIR / f"{course_id}.jpg"
                 try:
                     download_binary(
-                        f"{API_BASE}/level_thumbnail/{course_id}",
+                        f"{THUMBNAIL_API_BASE}/level_thumbnail/{course_id}",
                         output,
                         max(timeout, SLOW_THUMBNAIL_TIMEOUT),
                         max(retries, SLOW_THUMBNAIL_RETRIES),
