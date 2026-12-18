@@ -199,6 +199,7 @@ function detailMarkup(course) {
     <div class="detail-footer">
       <span>Publicado: ${escapeHtml(uploaded)}</span>
       <span>Data ID: ${metric(course.dataId)}</span>
+      <a href="https://mm2.1337.party/#/level/${encodeURIComponent(String(course.courseId).replace(/[-\s]/g, "").toUpperCase())}" target="_blank" rel="noopener noreferrer">Ver nivel en mm2.1337.party ↗</a>
     </div>
   `;
 }
