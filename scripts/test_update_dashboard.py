@@ -342,6 +342,28 @@ class RateLimitTests(unittest.TestCase):
             self.assertEqual(output.read_bytes(), b"image")
 
 
+class ThumbnailBackendTests(unittest.TestCase):
+    def test_provider_without_thumbnail_route_keeps_existing_images_and_uses_placeholders(self):
+        with tempfile.TemporaryDirectory() as directory:
+            thumbs = Path(directory)
+            (thumbs / "EXISTING.jpg").write_bytes(b"existing-image")
+            first = {"courseId": "EXISTING", "thumbnail": "remote"}
+            second = {"courseId": "MISSING", "thumbnail": "remote"}
+            payload = {"date": "2026-12-17", "generatedAt": "2026-12-18T13:00:00-06:00",
+                       "topLiked": [first, second], "topLongest": [second],
+                       "topLikedByDifficulty": {"Expert": [first, second]}}
+            with patch.object(dashboard, "THUMBS_DIR", thumbs), \
+                 patch.object(dashboard, "THUMBNAIL_API_BASE", ""), \
+                 patch.object(dashboard, "download_binary") as download:
+                dashboard.localize_thumbnails(payload, dt.date(2026, 12, 17),
+                                              timeout=10, retries=1, delay=0, workers=1)
+            download.assert_not_called()
+            self.assertTrue(first["thumbnail"].startswith("./thumbs/EXISTING.jpg?v="))
+            self.assertEqual(second["thumbnail"], "")
+            self.assertEqual(second["entireThumbnail"], "")
+            self.assertFalse((thumbs / "MISSING.jpg").exists())
+
+
 class ScanCheckpointTests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
