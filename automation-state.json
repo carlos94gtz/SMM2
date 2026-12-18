@@ -1,12 +1,12 @@
 {
-  "anchorDate": "2026-11-23",
-  "anchorStartId": 61101914,
+  "anchorDate": "2026-12-18",
+  "anchorStartId": 61284689,
   "idsPerDay": 10493,
-  "lastUpdatedDate": "2026-11-22",
-  "lastTotalLevels": 10298,
+  "lastUpdatedDate": "2026-12-17",
+  "lastTotalLevels": 5268,
   "lastScanRange": {
-    "startId": 61090636,
-    "endId": 61101914
+    "startId": 61279014,
+    "endId": 61284727
   },
-  "updatedAt": "2026-11-23T12:33:06-06:00"
+  "updatedAt": "2026-12-18T14:14:24-06:00"
 }
