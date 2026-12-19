@@ -1,6 +1,6 @@
 window.SMM2_DASHBOARD_DATA = {
   "generatedAt": "2026-12-19T15:53:04-06:00",
-  "assetVersion": "2026-12-19T15-53-04-06-00",
+  "assetVersion": "previews-20261219221154",
   "date": "2026-12-18",
   "timezone": "America/Mexico_City",
   "difficulties": [
@@ -40,8 +40,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "3.64%",
       "uploadTime": 221047,
       "uploadTimePretty": "03:41.047",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/0KH3MLRTG.jpg",
+      "entireThumbnail": "./previews/0KH3MLRTG-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "J7G9BCPYG",
@@ -62,8 +63,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "0.00%",
       "uploadTime": 268422,
       "uploadTimePretty": "04:28.422",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/J7G9BCPYG.jpg",
+      "entireThumbnail": "./previews/J7G9BCPYG-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "4HHSM92BG",
@@ -84,8 +86,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "0.00%",
       "uploadTime": 447699,
       "uploadTimePretty": "07:27.699",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/4HHSM92BG.jpg",
+      "entireThumbnail": "./previews/4HHSM92BG-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "N3WWM1FDG",
@@ -106,8 +109,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "0.00%",
       "uploadTime": 322016,
       "uploadTimePretty": "05:22.016",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/N3WWM1FDG.jpg",
+      "entireThumbnail": "./previews/N3WWM1FDG-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "8FW54JKDF",
@@ -128,8 +132,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "0.00%",
       "uploadTime": 254397,
       "uploadTimePretty": "04:14.397",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/8FW54JKDF.jpg",
+      "entireThumbnail": "./previews/8FW54JKDF-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "V86LNXDDG",
@@ -150,8 +155,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "0.00%",
       "uploadTime": 278301,
       "uploadTimePretty": "04:38.301",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/V86LNXDDG.jpg",
+      "entireThumbnail": "./previews/V86LNXDDG-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "DRPN430TG",
@@ -172,8 +178,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "3.23%",
       "uploadTime": 213039,
       "uploadTimePretty": "03:33.039",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/DRPN430TG.jpg",
+      "entireThumbnail": "./previews/DRPN430TG-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "2XX3720GG",
@@ -194,8 +201,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "0.00%",
       "uploadTime": 192577,
       "uploadTimePretty": "03:12.577",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/2XX3720GG.jpg",
+      "entireThumbnail": "./previews/2XX3720GG-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "V066C72BG",
@@ -216,8 +224,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "3.85%",
       "uploadTime": 264866,
       "uploadTimePretty": "04:24.866",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/V066C72BG.jpg",
+      "entireThumbnail": "./previews/V066C72BG-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "B61NT1HMG",
@@ -238,8 +247,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "0.00%",
       "uploadTime": 214849,
       "uploadTimePretty": "03:34.849",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/B61NT1HMG.jpg",
+      "entireThumbnail": "./previews/B61NT1HMG-map.jpg",
+      "previewGenerated": true
     }
   ],
   "topLikedByDifficulty": {
@@ -263,8 +273,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "3.64%",
         "uploadTime": 221047,
         "uploadTimePretty": "03:41.047",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/0KH3MLRTG.jpg",
+        "entireThumbnail": "./previews/0KH3MLRTG-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "J7G9BCPYG",
@@ -285,8 +296,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "0.00%",
         "uploadTime": 268422,
         "uploadTimePretty": "04:28.422",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/J7G9BCPYG.jpg",
+        "entireThumbnail": "./previews/J7G9BCPYG-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "4HHSM92BG",
@@ -307,8 +319,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "0.00%",
         "uploadTime": 447699,
         "uploadTimePretty": "07:27.699",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/4HHSM92BG.jpg",
+        "entireThumbnail": "./previews/4HHSM92BG-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "N3WWM1FDG",
@@ -329,8 +342,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "0.00%",
         "uploadTime": 322016,
         "uploadTimePretty": "05:22.016",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/N3WWM1FDG.jpg",
+        "entireThumbnail": "./previews/N3WWM1FDG-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "8FW54JKDF",
@@ -351,8 +365,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "0.00%",
         "uploadTime": 254397,
         "uploadTimePretty": "04:14.397",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/8FW54JKDF.jpg",
+        "entireThumbnail": "./previews/8FW54JKDF-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "V86LNXDDG",
@@ -373,8 +388,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "0.00%",
         "uploadTime": 278301,
         "uploadTimePretty": "04:38.301",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/V86LNXDDG.jpg",
+        "entireThumbnail": "./previews/V86LNXDDG-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "DRPN430TG",
@@ -395,8 +411,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "3.23%",
         "uploadTime": 213039,
         "uploadTimePretty": "03:33.039",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/DRPN430TG.jpg",
+        "entireThumbnail": "./previews/DRPN430TG-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "2XX3720GG",
@@ -417,8 +434,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "0.00%",
         "uploadTime": 192577,
         "uploadTimePretty": "03:12.577",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/2XX3720GG.jpg",
+        "entireThumbnail": "./previews/2XX3720GG-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "V066C72BG",
@@ -439,8 +457,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "3.85%",
         "uploadTime": 264866,
         "uploadTimePretty": "04:24.866",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/V066C72BG.jpg",
+        "entireThumbnail": "./previews/V066C72BG-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "B61NT1HMG",
@@ -461,8 +480,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "0.00%",
         "uploadTime": 214849,
         "uploadTimePretty": "03:34.849",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/B61NT1HMG.jpg",
+        "entireThumbnail": "./previews/B61NT1HMG-map.jpg",
+        "previewGenerated": true
       }
     ]
   },
@@ -486,8 +506,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "0.00%",
       "uploadTime": 474526,
       "uploadTimePretty": "07:54.526",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/X7C3T603G.jpg",
+      "entireThumbnail": "./previews/X7C3T603G-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "SH4HSWTBG",
@@ -508,8 +529,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "0.00%",
       "uploadTime": 465480,
       "uploadTimePretty": "07:45.480",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/SH4HSWTBG.jpg",
+      "entireThumbnail": "./previews/SH4HSWTBG-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "4HHSM92BG",
@@ -530,8 +552,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "0.00%",
       "uploadTime": 447699,
       "uploadTimePretty": "07:27.699",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/4HHSM92BG.jpg",
+      "entireThumbnail": "./previews/4HHSM92BG-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "0FM2F60QF",
@@ -552,8 +575,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "0.00%",
       "uploadTime": 370625,
       "uploadTimePretty": "06:10.625",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/0FM2F60QF.jpg",
+      "entireThumbnail": "./previews/0FM2F60QF-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "68KWHBMCG",
@@ -574,8 +598,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "0.00%",
       "uploadTime": 351652,
       "uploadTimePretty": "05:51.652",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/68KWHBMCG.jpg",
+      "entireThumbnail": "./previews/68KWHBMCG-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "8RD9YK4TF",
@@ -596,8 +621,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "0.00%",
       "uploadTime": 329507,
       "uploadTimePretty": "05:29.507",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/8RD9YK4TF.jpg",
+      "entireThumbnail": "./previews/8RD9YK4TF-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "N3WWM1FDG",
@@ -618,8 +644,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "0.00%",
       "uploadTime": 322016,
       "uploadTimePretty": "05:22.016",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/N3WWM1FDG.jpg",
+      "entireThumbnail": "./previews/N3WWM1FDG-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "QNY0KYDRG",
@@ -640,8 +667,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "0.00%",
       "uploadTime": 305799,
       "uploadTimePretty": "05:05.799",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/QNY0KYDRG.jpg",
+      "entireThumbnail": "./previews/QNY0KYDRG-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "VNBCRRBWG",
@@ -662,8 +690,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "0.00%",
       "uploadTime": 303266,
       "uploadTimePretty": "05:03.266",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/VNBCRRBWG.jpg",
+      "entireThumbnail": "./previews/VNBCRRBWG-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "4RFWQT8XF",
@@ -684,8 +713,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "16.67%",
       "uploadTime": 294106,
       "uploadTimePretty": "04:54.106",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/4RFWQT8XF.jpg",
+      "entireThumbnail": "./previews/4RFWQT8XF-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "S9TCG62PG",
@@ -706,8 +736,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "0.00%",
       "uploadTime": 287828,
       "uploadTimePretty": "04:47.828",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/S9TCG62PG.jpg",
+      "entireThumbnail": "./previews/S9TCG62PG-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "S7BDD90QF",
@@ -728,8 +759,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "0.00%",
       "uploadTime": 281431,
       "uploadTimePretty": "04:41.431",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/S7BDD90QF.jpg",
+      "entireThumbnail": "./previews/S7BDD90QF-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "V86LNXDDG",
@@ -750,8 +782,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "0.00%",
       "uploadTime": 278301,
       "uploadTimePretty": "04:38.301",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/V86LNXDDG.jpg",
+      "entireThumbnail": "./previews/V86LNXDDG-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "J7BK9603G",
@@ -772,8 +805,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "0.00%",
       "uploadTime": 274085,
       "uploadTimePretty": "04:34.085",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/J7BK9603G.jpg",
+      "entireThumbnail": "./previews/J7BK9603G-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "D33G3C4XG",
@@ -794,8 +828,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "25.00%",
       "uploadTime": 269978,
       "uploadTimePretty": "04:29.978",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/D33G3C4XG.jpg",
+      "entireThumbnail": "./previews/D33G3C4XG-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "J7G9BCPYG",
@@ -816,8 +851,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "0.00%",
       "uploadTime": 268422,
       "uploadTimePretty": "04:28.422",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/J7G9BCPYG.jpg",
+      "entireThumbnail": "./previews/J7G9BCPYG-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "V066C72BG",
@@ -838,8 +874,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "3.85%",
       "uploadTime": 264866,
       "uploadTimePretty": "04:24.866",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/V066C72BG.jpg",
+      "entireThumbnail": "./previews/V066C72BG-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "8FW54JKDF",
@@ -860,8 +897,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "0.00%",
       "uploadTime": 254397,
       "uploadTimePretty": "04:14.397",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/8FW54JKDF.jpg",
+      "entireThumbnail": "./previews/8FW54JKDF-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "DKSYPBK4G",
@@ -882,8 +920,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "20.00%",
       "uploadTime": 252033,
       "uploadTimePretty": "04:12.033",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/DKSYPBK4G.jpg",
+      "entireThumbnail": "./previews/DKSYPBK4G-map.jpg",
+      "previewGenerated": true
     },
     {
       "courseId": "DFBM5F6PF",
@@ -904,8 +943,9 @@ window.SMM2_DASHBOARD_DATA = {
       "clearRatePretty": "25.00%",
       "uploadTime": 249642,
       "uploadTimePretty": "04:09.642",
-      "thumbnail": "",
-      "entireThumbnail": ""
+      "thumbnail": "./previews/DFBM5F6PF.jpg",
+      "entireThumbnail": "./previews/DFBM5F6PF-map.jpg",
+      "previewGenerated": true
     }
   ],
   "topLongestByDifficulty": {
@@ -929,8 +969,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "0.00%",
         "uploadTime": 474526,
         "uploadTimePretty": "07:54.526",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/X7C3T603G.jpg",
+        "entireThumbnail": "./previews/X7C3T603G-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "SH4HSWTBG",
@@ -951,8 +992,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "0.00%",
         "uploadTime": 465480,
         "uploadTimePretty": "07:45.480",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/SH4HSWTBG.jpg",
+        "entireThumbnail": "./previews/SH4HSWTBG-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "4HHSM92BG",
@@ -973,8 +1015,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "0.00%",
         "uploadTime": 447699,
         "uploadTimePretty": "07:27.699",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/4HHSM92BG.jpg",
+        "entireThumbnail": "./previews/4HHSM92BG-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "0FM2F60QF",
@@ -995,8 +1038,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "0.00%",
         "uploadTime": 370625,
         "uploadTimePretty": "06:10.625",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/0FM2F60QF.jpg",
+        "entireThumbnail": "./previews/0FM2F60QF-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "68KWHBMCG",
@@ -1017,8 +1061,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "0.00%",
         "uploadTime": 351652,
         "uploadTimePretty": "05:51.652",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/68KWHBMCG.jpg",
+        "entireThumbnail": "./previews/68KWHBMCG-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "8RD9YK4TF",
@@ -1039,8 +1084,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "0.00%",
         "uploadTime": 329507,
         "uploadTimePretty": "05:29.507",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/8RD9YK4TF.jpg",
+        "entireThumbnail": "./previews/8RD9YK4TF-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "N3WWM1FDG",
@@ -1061,8 +1107,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "0.00%",
         "uploadTime": 322016,
         "uploadTimePretty": "05:22.016",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/N3WWM1FDG.jpg",
+        "entireThumbnail": "./previews/N3WWM1FDG-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "QNY0KYDRG",
@@ -1083,8 +1130,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "0.00%",
         "uploadTime": 305799,
         "uploadTimePretty": "05:05.799",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/QNY0KYDRG.jpg",
+        "entireThumbnail": "./previews/QNY0KYDRG-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "VNBCRRBWG",
@@ -1105,8 +1153,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "0.00%",
         "uploadTime": 303266,
         "uploadTimePretty": "05:03.266",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/VNBCRRBWG.jpg",
+        "entireThumbnail": "./previews/VNBCRRBWG-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "4RFWQT8XF",
@@ -1127,8 +1176,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "16.67%",
         "uploadTime": 294106,
         "uploadTimePretty": "04:54.106",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/4RFWQT8XF.jpg",
+        "entireThumbnail": "./previews/4RFWQT8XF-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "S9TCG62PG",
@@ -1149,8 +1199,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "0.00%",
         "uploadTime": 287828,
         "uploadTimePretty": "04:47.828",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/S9TCG62PG.jpg",
+        "entireThumbnail": "./previews/S9TCG62PG-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "S7BDD90QF",
@@ -1171,8 +1222,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "0.00%",
         "uploadTime": 281431,
         "uploadTimePretty": "04:41.431",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/S7BDD90QF.jpg",
+        "entireThumbnail": "./previews/S7BDD90QF-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "V86LNXDDG",
@@ -1193,8 +1245,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "0.00%",
         "uploadTime": 278301,
         "uploadTimePretty": "04:38.301",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/V86LNXDDG.jpg",
+        "entireThumbnail": "./previews/V86LNXDDG-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "J7BK9603G",
@@ -1215,8 +1268,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "0.00%",
         "uploadTime": 274085,
         "uploadTimePretty": "04:34.085",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/J7BK9603G.jpg",
+        "entireThumbnail": "./previews/J7BK9603G-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "D33G3C4XG",
@@ -1237,8 +1291,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "25.00%",
         "uploadTime": 269978,
         "uploadTimePretty": "04:29.978",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/D33G3C4XG.jpg",
+        "entireThumbnail": "./previews/D33G3C4XG-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "J7G9BCPYG",
@@ -1259,8 +1314,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "0.00%",
         "uploadTime": 268422,
         "uploadTimePretty": "04:28.422",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/J7G9BCPYG.jpg",
+        "entireThumbnail": "./previews/J7G9BCPYG-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "V066C72BG",
@@ -1281,8 +1337,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "3.85%",
         "uploadTime": 264866,
         "uploadTimePretty": "04:24.866",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/V066C72BG.jpg",
+        "entireThumbnail": "./previews/V066C72BG-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "8FW54JKDF",
@@ -1303,8 +1360,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "0.00%",
         "uploadTime": 254397,
         "uploadTimePretty": "04:14.397",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/8FW54JKDF.jpg",
+        "entireThumbnail": "./previews/8FW54JKDF-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "DKSYPBK4G",
@@ -1325,8 +1383,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "20.00%",
         "uploadTime": 252033,
         "uploadTimePretty": "04:12.033",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/DKSYPBK4G.jpg",
+        "entireThumbnail": "./previews/DKSYPBK4G-map.jpg",
+        "previewGenerated": true
       },
       {
         "courseId": "DFBM5F6PF",
@@ -1347,8 +1406,9 @@ window.SMM2_DASHBOARD_DATA = {
         "clearRatePretty": "25.00%",
         "uploadTime": 249642,
         "uploadTimePretty": "04:09.642",
-        "thumbnail": "",
-        "entireThumbnail": ""
+        "thumbnail": "./previews/DFBM5F6PF.jpg",
+        "entireThumbnail": "./previews/DFBM5F6PF-map.jpg",
+        "previewGenerated": true
       }
     ]
   }
