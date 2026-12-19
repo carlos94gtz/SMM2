@@ -1,0 +1,67 @@
+name: Generate level previews
+
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: [Update SMM2 dashboard]
+    types: [completed]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: smm2-level-previews
+  cancel-in-progress: false
+
+jobs:
+  previews:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - name: Configure Git transfer
+        run: git config --global http.version HTTP/1.1
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Save source revision
+        run: |
+          $blob = git rev-parse HEAD:data.js
+          "DATA_BLOB=$blob" >> $env:GITHUB_ENV
+      - name: Install image tools
+        run: |
+          python -m pip install Pillow==12.3.0
+          $zip = Join-Path $env:RUNNER_TEMP toost.zip
+          Invoke-WebRequest 'https://github.com/TheGreatRambler/toost/releases/download/v2.0.2/toost_windows.zip' -OutFile $zip
+          if ((Get-FileHash $zip -Algorithm SHA256).Hash.ToLower() -ne '953b1018ce3f23020d3d5292c636898ef4d735622c6b927497c4ed5c0dc9c075') { throw 'Renderer checksum mismatch' }
+          Expand-Archive -LiteralPath $zip -DestinationPath (Join-Path $env:RUNNER_TEMP toost)
+      - name: Generate missing previews
+        run: python scripts/generate_previews.py --renderer "$env:RUNNER_TEMP/toost"
+      - name: Publish previews if rankings are still current
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add previews data.js index.html
+          git diff --cached --quiet
+          if ($LASTEXITCODE -eq 0) { exit 0 }
+          git commit -m 'Add generated map previews to published Expert rankings'
+          if ($LASTEXITCODE -ne 0) { throw 'Commit failed' }
+          for ($attempt = 1; $attempt -le 3; $attempt++) {
+            git fetch origin main
+            if ($LASTEXITCODE -ne 0) { throw 'Fetch failed' }
+            $current = git rev-parse origin/main:data.js
+            if ($current -ne $env:DATA_BLOB) {
+              Write-Host 'Rankings changed during rendering; keeping the newer publication.'
+              exit 0
+            }
+            git rebase origin/main
+            if ($LASTEXITCODE -ne 0) { throw 'Rebase failed' }
+            git push origin HEAD:main
+            if ($LASTEXITCODE -eq 0) { exit 0 }
+            Start-Sleep -Seconds 5
+          }
+          throw 'Could not publish previews after three attempts'
