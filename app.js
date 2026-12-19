@@ -169,12 +169,12 @@ function detailMarkup(course) {
   const title = text(course.name);
   const description = text(course.description);
   const uploaded = text(course.uploadedPretty);
-  const image = img(course.thumbnail, title);
+  const image = img(course.entireThumbnail || course.thumbnail, title);
   const courseId = formatCourseId(course.courseId);
 
   return `
     <div class="detail-layout">
-      <div class="detail-media">${image}</div>
+      <div class="detail-media">${image}${course.previewGenerated ? '<p>Vista del mapa generada</p>' : ""}</div>
       <div class="detail-copy">
         <p class="kicker">Detalle del nivel</p>
         <h2 id="detailTitle">${escapeHtml(title)}</h2>
