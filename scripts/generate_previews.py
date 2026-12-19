@@ -99,10 +99,10 @@ def generate(root, renderer, delay=5):
                     changed = True
     if changed:
         payload["assetVersion"] = "previews-" + dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d%H%M%S")
-        data_path.write_text("window.SMM2_DASHBOARD_DATA = " + json.dumps(payload, ensure_ascii=False, indent=2) + ";\n", encoding="utf-8")
         import update_dashboard
         update_dashboard.INDEX_HTML = root / "index.html"
         update_dashboard.update_index(payload)
+        data_path.write_text("window.SMM2_DASHBOARD_DATA = " + json.dumps(payload, ensure_ascii=False, indent=2) + ";\n", encoding="utf-8")
     print(f"Previews ready: {len(available)}/{len(courses)}", flush=True)
     return len(available)
 
