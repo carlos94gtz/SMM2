@@ -1,12 +1,12 @@
 window.ROBLOX_DASHBOARD_DATA = {
-  "generatedAt": "2026-12-18T14:15:13-06:00",
-  "targetDate": "2026-12-17",
-  "targetDateLabel": "2026-12-17",
+  "generatedAt": "2026-12-19T15:53:53-06:00",
+  "targetDate": "2026-12-18",
+  "targetDateLabel": "2026-12-18",
   "source": "Roblox public web APIs, filtered by games.created",
   "stats": {
     "sampleSize": 0,
     "matchedCreatedYesterday": 0,
-    "seedIds": 340,
+    "seedIds": 337,
     "scannedIds": 0,
     "scanRange": null,
     "idStride": null,
@@ -24,17 +24,17 @@ window.ROBLOX_DASHBOARD_DATA = {
     {
       "id": "up-and-coming",
       "name": "Up-and-Coming",
-      "count": 97
+      "count": 96
     },
     {
       "id": "top-playing-now",
       "name": "Top Playing Now",
-      "count": 97
+      "count": 98
     },
     {
       "id": "fun-with-friends",
       "name": "Fun with Friends",
-      "count": 97
+      "count": 96
     },
     {
       "id": "top-revisited",
